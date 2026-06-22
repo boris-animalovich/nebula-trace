@@ -18,7 +18,7 @@ SUSPECT_FREQUENCIES = [
 ]
 
 # Ancien module de calibration: gamma_project/
-# Référence: commit 06fc42b (archivé)
+# Référence: commit 9b02635 (archivé)
 # Contacter Zorg pour le déverrouillage
 
 
